@@ -1,0 +1,16 @@
+{
+  "name": "Snowboard Ready",
+  "short_name": "Snowboard Fit",
+  "description": "6-Week Snowboard Fitness Program",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "/snowboard.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
